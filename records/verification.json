@@ -1,5 +1,5 @@
 {
-  "scope": "The standalone order-23 closure was stopped after restart checks. Completed baseline journal fingerprints are separate.",
+  "scope": "The two order-23 closures were regenerated from a fresh checkout of v0.1.0. See full-replay.json for final cursors and both exact comparisons.",
   "cases": {
     "ordinary": {
       "seeds": {
@@ -18,13 +18,22 @@
           "excluded_moments": 16
         }
       },
-      "partial_closure": {
-        "discovered": 591775,
-        "expanded": 19375,
-        "finished": false,
-        "squares": 478
-      },
-      "partial_keyed_pairs_matched": 478
+      "full_closure": {
+        "case": "ordinary",
+        "threshold": 679500000,
+        "expanded": 37294305,
+        "discovered": 37294305,
+        "candidates": 6456,
+        "missing": 0,
+        "extra": 0,
+        "altered_scores": 0,
+        "duplicate_keys": 0,
+        "canonical_sha256": "96cd9a7b45926ca802e9520c64b8b07b1a675c8e9928ba868c5fad8805a8aef1",
+        "seeds_sha256": "0424703fc97392be065044f75f8bc54b48ee14b49ff087cd5cd177ca8f32ab7d",
+        "border_nodes": 37147289232,
+        "above_threshold_visits": 1232906209,
+        "cache_insertions": 1000087688
+      }
     },
     "negative": {
       "seeds": {
@@ -42,13 +51,22 @@
           "excluded_moments": 12
         }
       },
-      "partial_closure": {
-        "discovered": 864391,
-        "expanded": 61440,
-        "finished": false,
-        "squares": 427
-      },
-      "partial_keyed_pairs_matched": 427
+      "full_closure": {
+        "case": "negative",
+        "threshold": 668500000,
+        "expanded": 34517898,
+        "discovered": 34517898,
+        "candidates": 5266,
+        "missing": 0,
+        "extra": 0,
+        "altered_scores": 0,
+        "duplicate_keys": 0,
+        "canonical_sha256": "f3cbbe2dfefecc74f898700888f6eb5efa3d9fa0f338733bbbde722b80dbd5df",
+        "seeds_sha256": "1cfa5c380366fbb2802b75d8f6f0f70cbd266ce3877c928d58711fa8654fe688",
+        "border_nodes": 18342097496,
+        "above_threshold_visits": 533468763,
+        "cache_insertions": 476756876
+      }
     }
   },
   "sign_control": {
@@ -65,6 +83,8 @@
     "negative.txt": "f3cbbe2dfefecc74f898700888f6eb5efa3d9fa0f338733bbbde722b80dbd5df",
     "ordinary-decisions.json": "fa35ba5c1f5c59ace33dc83d82363f3bcefdd079117478ec8678565cefb935aa",
     "ordinary-journal.json": "f5fd2dfd917d8be3ce89b92e0a9b959bbab6435c68ef9970ea9c1d43b3688ea7",
-    "ordinary.txt": "96cd9a7b45926ca802e9520c64b8b07b1a675c8e9928ba868c5fad8805a8aef1"
+    "ordinary.txt": "96cd9a7b45926ca802e9520c64b8b07b1a675c8e9928ba868c5fad8805a8aef1",
+    "full-replay.json": "5c9cff8ab6bb8fc2f54b9c5bddd060797c0735f7fab43aa791bccb5b4ebccc6a",
+    "boundary-control.json": "8e74f704842511778d91e76404bcca702ca2bfff4629a62845b893796872fb60"
   }
 }

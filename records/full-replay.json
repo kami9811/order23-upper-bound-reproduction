@@ -1,0 +1,130 @@
+{
+  "completion_date_utc": "2026-11-29",
+  "source_tag": "v0.1.0",
+  "source_commit": "dbc81fa6bb7d3ce4df63bc7370b0fcdf496bc43b",
+  "hardware": "Apple M6, 12 cores, 32 GB RAM, arm64",
+  "comparison": "Each complete square-score and Gram-key list sorted by key was identical to the archived bytes.",
+  "cases": {
+    "ordinary": {
+      "run": {
+        "canonical_sha256": "96cd9a7b45926ca802e9520c64b8b07b1a675c8e9928ba868c5fad8805a8aef1",
+        "case": "ordinary",
+        "closure": {
+          "discovered": 37294305,
+          "expanded": 37294305,
+          "finished": true,
+          "matched_keys": 6456,
+          "squares": 6456
+        },
+        "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+        "completed": "2026-11-29T19:15:52.401744+00:00",
+        "duplicate_keys": 0,
+        "missing": 0,
+        "python": "3.12.14",
+        "seconds": 10569.61,
+        "seeds": {
+          "boundary": 453,
+          "case": "ordinary",
+          "roots": 671,
+          "seeds_sha256": "0424703fc97392be065044f75f8bc54b48ee14b49ff087cd5cd177ca8f32ab7d",
+          "threshold": 679500000
+        },
+        "signs": {
+          "candidates": 6456,
+          "decisions": {
+            "excluded": 1262,
+            "excluded_compatible": 1,
+            "excluded_hasse": 5177,
+            "excluded_moments": 16
+          }
+        },
+        "source_commit": "dbc81fa6bb7d3ce4df63bc7370b0fcdf496bc43b",
+        "started": "2026-11-29T16:19:42.762093+00:00",
+        "unexpected": 0,
+        "workers": 5
+      },
+      "comparison": {
+        "case": "ordinary",
+        "threshold": 679500000,
+        "expanded": 37294305,
+        "discovered": 37294305,
+        "candidates": 6456,
+        "missing": 0,
+        "extra": 0,
+        "altered_scores": 0,
+        "duplicate_keys": 0,
+        "canonical_sha256": "96cd9a7b45926ca802e9520c64b8b07b1a675c8e9928ba868c5fad8805a8aef1",
+        "seeds_sha256": "0424703fc97392be065044f75f8bc54b48ee14b49ff087cd5cd177ca8f32ab7d",
+        "border_nodes": 37147289232,
+        "above_threshold_visits": 1232906209,
+        "cache_insertions": 1000087688
+      },
+      "resource_measurements": {
+        "driver_wall_seconds_including_postchecks": 10569.61,
+        "workers": 5,
+        "largest_observed_os_lifetime_physical_footprint_bytes": 6557015264,
+        "memory_sample_count": 336
+      }
+    },
+    "negative": {
+      "run": {
+        "canonical_sha256": "f3cbbe2dfefecc74f898700888f6eb5efa3d9fa0f338733bbbde722b80dbd5df",
+        "case": "negative",
+        "closure": {
+          "discovered": 34517898,
+          "expanded": 34517898,
+          "finished": true,
+          "matched_keys": 5266,
+          "squares": 5266
+        },
+        "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+        "completed": "2026-11-29T17:33:24.399049+00:00",
+        "duplicate_keys": 0,
+        "missing": 0,
+        "python": "3.12.14",
+        "seconds": 4421.62,
+        "seeds": {
+          "boundary": 1,
+          "case": "negative",
+          "roots": 51805,
+          "seeds_sha256": "1cfa5c380366fbb2802b75d8f6f0f70cbd266ce3877c928d58711fa8654fe688",
+          "threshold": 668500000
+        },
+        "signs": {
+          "candidates": 5266,
+          "decisions": {
+            "excluded": 1252,
+            "excluded_hasse": 4002,
+            "excluded_moments": 12
+          }
+        },
+        "source_commit": "dbc81fa6bb7d3ce4df63bc7370b0fcdf496bc43b",
+        "started": "2026-11-29T16:19:42.762034+00:00",
+        "unexpected": 0,
+        "workers": 7
+      },
+      "comparison": {
+        "case": "negative",
+        "threshold": 668500000,
+        "expanded": 34517898,
+        "discovered": 34517898,
+        "candidates": 5266,
+        "missing": 0,
+        "extra": 0,
+        "altered_scores": 0,
+        "duplicate_keys": 0,
+        "canonical_sha256": "f3cbbe2dfefecc74f898700888f6eb5efa3d9fa0f338733bbbde722b80dbd5df",
+        "seeds_sha256": "1cfa5c380366fbb2802b75d8f6f0f70cbd266ce3877c928d58711fa8654fe688",
+        "border_nodes": 18342097496,
+        "above_threshold_visits": 533468763,
+        "cache_insertions": 476756876
+      },
+      "resource_measurements": {
+        "driver_wall_seconds_including_postchecks": 4421.62,
+        "workers": 7,
+        "largest_observed_os_lifetime_physical_footprint_bytes": 7778198768,
+        "memory_sample_count": 132
+      }
+    }
+  }
+}
