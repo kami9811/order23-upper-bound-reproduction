@@ -27,6 +27,8 @@ python3 -B replay.py seeds ordinary work/ordinary
 python3 -B replay.py seeds negative work/negative
 ```
 
+After generating the seeds, run `python3 -B boundary_control.py work/ordinary work/negative` to test the first boundary minor of each case against all 4,194,304 labelled borders. The control enumerates by a Gray code and evaluates the exact Schur complement directly. It compares both the set of all above-threshold scores and the canonical square-key set with the production boundary search. Only the final labelling of square candidates is shared. The independent score computation evaluates every border. [Control results](records/boundary-control.json)
+
 The ordinary branch gives 671 full roots and 453 boundary minors. The marked branch gives 51,805 and 1. The input-file digests are in [verification.json](records/verification.json).
 
 ```sh

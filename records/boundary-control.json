@@ -1,0 +1,22 @@
+[
+  {
+    "case": "ordinary",
+    "minor_key": "806010000e18400000e001800400000330000400000000f00000007800038000",
+    "minor_score": 92548828125000000,
+    "labelled_borders": 4194304,
+    "labelled_above_threshold": 53800,
+    "labelled_square_borders": 2,
+    "distinct_scores": 160,
+    "distinct_square_grams": 1
+  },
+  {
+    "case": "negative",
+    "minor_key": "00e050202c10032100800000060060042000000001c000c08000007000030000",
+    "minor_score": 89484082031250000,
+    "labelled_borders": 4194304,
+    "labelled_above_threshold": 53332,
+    "labelled_square_borders": 0,
+    "distinct_scores": 455,
+    "distinct_square_grams": 0
+  }
+]
