@@ -1,0 +1,13 @@
+[
+  {
+    "algorithm": "monotone-energy-v1",
+    "cores": 53667151,
+    "expanded": 53667151,
+    "finished": true,
+    "forced": 453,
+    "inclusive_threshold": 679500000,
+    "mark": 0,
+    "roots": 671,
+    "squares": 6456
+  }
+]

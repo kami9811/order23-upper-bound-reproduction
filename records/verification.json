@@ -1,0 +1,70 @@
+{
+  "scope": "The standalone order-23 closure was stopped after restart checks. Completed baseline journal fingerprints are separate.",
+  "cases": {
+    "ordinary": {
+      "seeds": {
+        "case": "ordinary",
+        "threshold": 679500000,
+        "roots": 671,
+        "boundary": 453,
+        "seeds_sha256": "0424703fc97392be065044f75f8bc54b48ee14b49ff087cd5cd177ca8f32ab7d"
+      },
+      "signs": {
+        "candidates": 6456,
+        "decisions": {
+          "excluded": 1262,
+          "excluded_compatible": 1,
+          "excluded_hasse": 5177,
+          "excluded_moments": 16
+        }
+      },
+      "partial_closure": {
+        "discovered": 591775,
+        "expanded": 19375,
+        "finished": false,
+        "squares": 478
+      },
+      "partial_keyed_pairs_matched": 478
+    },
+    "negative": {
+      "seeds": {
+        "case": "negative",
+        "threshold": 668500000,
+        "roots": 51805,
+        "boundary": 1,
+        "seeds_sha256": "1cfa5c380366fbb2802b75d8f6f0f70cbd266ce3877c928d58711fa8654fe688"
+      },
+      "signs": {
+        "candidates": 5266,
+        "decisions": {
+          "excluded": 1252,
+          "excluded_hasse": 4002,
+          "excluded_moments": 12
+        }
+      },
+      "partial_closure": {
+        "discovered": 864391,
+        "expanded": 61440,
+        "finished": false,
+        "squares": 427
+      },
+      "partial_keyed_pairs_matched": 427
+    }
+  },
+  "sign_control": {
+    "matrix": "J - 2I (order 23)",
+    "normalized_determinant": 21,
+    "sign_directions": 23,
+    "orthogonal_pairs": 253,
+    "outcome": "realized"
+  },
+  "record_sha256": {
+    "historical-cores.json": "3ecc57c337ecf4eca2d8ea85fd48fb0d580ed56437e61f288cd5f2c9f84e2f04",
+    "negative-decisions.json": "ba732b47a4632dd8e026bd5ca5400bcb2051f674d3bd821fdf1bdd692f1569a7",
+    "negative-journal.json": "c8942c2ee73968af8f197f8d380c63eefc343ef061c29e0f7c74163c9ea9839d",
+    "negative.txt": "f3cbbe2dfefecc74f898700888f6eb5efa3d9fa0f338733bbbde722b80dbd5df",
+    "ordinary-decisions.json": "fa35ba5c1f5c59ace33dc83d82363f3bcefdd079117478ec8678565cefb935aa",
+    "ordinary-journal.json": "f5fd2dfd917d8be3ce89b92e0a9b959bbab6435c68ef9970ea9c1d43b3688ea7",
+    "ordinary.txt": "96cd9a7b45926ca802e9520c64b8b07b1a675c8e9928ba868c5fad8805a8aef1"
+  }
+}

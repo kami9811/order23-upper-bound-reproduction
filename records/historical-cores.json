@@ -1,0 +1,23 @@
+[
+  {
+    "path": "monotone-ordinary-6795/cores.bin",
+    "bytes": 1717348832,
+    "entries": 53667151,
+    "sha256": "ff77d601e16fb309d18fdd6c61a583593be2c550600df01544fc75a55bc9f1a2",
+    "cursor": "53667151 44615341918 1208325317 979337590 53667151 6456"
+  },
+  {
+    "path": "negative-6685/cores.txt",
+    "bytes": 4934001345,
+    "entries": 75907713,
+    "sha256": "6075d71aaaf49ba403a791f4498904479be8f67dbebbe31f596f411f53ffcfc2",
+    "cursor": "9167872 5399581994 402746463 108070288 75907713 2250"
+  },
+  {
+    "path": "negative-6685-fast/extra-cores.txt",
+    "bytes": 11372058165,
+    "entries": 174954741,
+    "sha256": "98195b1d2aa1d8a4ada572d8069d57778f1a31001c414893b0e90a5729eef324",
+    "cursor": "250862454 83180262072 1882420173 411753664 250862454 5266"
+  }
+]

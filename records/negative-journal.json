@@ -1,0 +1,25 @@
+[
+  {
+    "cores": 75907713,
+    "expanded": 9167872,
+    "finished": false,
+    "forced": 1,
+    "inclusive_threshold": 668500000,
+    "mark": -5,
+    "roots": 51805,
+    "squares": 2250
+  },
+  {
+    "control_matches": false,
+    "directed": true,
+    "expanded": 250862454,
+    "finished": true,
+    "mark": -5,
+    "old_expanded": 9167872,
+    "old_total": 75907713,
+    "source": "negative-6685",
+    "squares": 5266,
+    "threshold": 668500000,
+    "total": 250862454
+  }
+]
